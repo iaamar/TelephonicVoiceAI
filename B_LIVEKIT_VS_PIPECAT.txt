@@ -1,0 +1,23 @@
+LiveKit vs Pipecat – Short Write-Up
+
+LiveKit
+Pros:
+	•	Mature and battle-tested. Designed for production real-time media and used at scale.
+	•	Scalable. Proven to handle 1,000+ concurrent calls.
+	•	Feature-rich. Rooms, tracks, SFU, recording, permissions, and more.
+
+Cons:
+	•	Operational complexity. More moving parts: server, TURN, scaling layers.
+	•	Cost. Cloud pricing can become expensive unless self-hosted.
+
+Pipecat
+Pros:
+	•	Simple to build with. Great for rapid prototyping of AI voice agents.
+	•	Lower initial complexity. Fewer concepts to learn and easier for local development.
+
+Cons:
+	•	Less production-proven at scale.
+	•	Unclear scalability envelope. Not well documented for 1,000+ concurrent calls.
+
+When to Use Which:
+Use LiveKit when you need production reliability, more than 100 concurrent calls, and proper SLAs. Use Pipecat when prototyping or handling fewer than 20 calls and moving fast on UX and agent behavior. For CozmoAI, LiveKit is the right choice because we are targeting production reliability and future 1,000-call scalability.
